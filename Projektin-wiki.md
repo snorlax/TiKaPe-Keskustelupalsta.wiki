@@ -1,4 +1,3 @@
-#Welcome to the TiKaPe-Keskustelupalsta wiki!
-
-##Tänne voi tehdä dokumentoinnin + ohjeet yms :)
+#Tänne voi tehdä dokumentoinnin + ohjeet yms :)
+##Väliotsikko
 jee jee
